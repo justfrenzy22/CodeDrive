@@ -1,6 +1,6 @@
 "use client";
 
-import { LiquidSidebar } from "@justfrenzy/liquid-glass";
+import { LiquidTable, LiquidSidebar } from "@justfrenzy/liquid-glass";
 import { useState } from "react";
 import { CustomizableSkeleton } from "./components/customizable-skeleton";
 import { CreateFolderAction } from "./components/create-folder-action";
@@ -10,9 +10,10 @@ export default function Home() {
 	const [folders, setFolders] = useState<
 		{ id: string; label: string; href: string }[]
 	>([]);
-	
+
 	return (
 		<div
+			className="flex"
 			style={{
 				minHeight: "100dvh",
 				backgroundImage:
@@ -26,9 +27,7 @@ export default function Home() {
 				className="h-dvh w-[260px]"
 				header={<CustomizableSkeleton variant="brand" textSize="lg" />}
 				actions={<CreateFolderAction />}
-				items={[
-					...folders,
-				]}
+				items={[...folders]}
 				footer={<SidebarFooterPlaceholder />}
 				onNavigate={(id) => console.log(id)}
 			>
@@ -38,6 +37,14 @@ export default function Home() {
 				<CustomizableSkeleton textSize="md" />
 				<CustomizableSkeleton textSize="lg" />
 			</LiquidSidebar>
+			<LiquidTable
+				appearance="finder"
+				aria-label="Files"
+				columns={[{ id: "name", label: "Name", isRowHeader: true }]}
+				rows={[{ id: "brief", values: { name: "Project brief" } }]}
+				selectionMode="multiple"
+				selectionAppearance="subtle"
+			/>
 		</div>
 	);
 }
