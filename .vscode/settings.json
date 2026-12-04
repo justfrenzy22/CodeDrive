@@ -1,0 +1,23 @@
+{
+    "cSpell.words": [
+        "justfrenzy"
+    ],
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#1073cf2d",
+        "editor.lineHighlightBorder": "#9fced11f",
+        "titleBar.activeBackground": "#f7f1a5",
+        "titleBar.activeForeground": "#000000",
+        "titleBar.inactiveBackground": "#f7f1a5",
+        "titleBar.inactiveForeground": "#000000",
+        "titleBar.border": "#f7f1a5",
+        "activityBar.background": "#f7f1a5",
+        "activityBar.foreground": "#000000",
+        "statusBar.background": "#f7f1a5",
+        "statusBar.foreground": "#000000",
+        "statusBar.debuggingBackground": "#f7f1a5",
+        "statusBar.debuggingForeground": "#000000",
+        "tab.activeBorder": "#f7f1a5",
+        "iLoveWorkSpaceColors": true,
+        "iLoveWorkSpaceRandom": false
+    }
+}
